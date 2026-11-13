@@ -10,6 +10,10 @@
 
 <div align="center">
   <table>
+    <td align="center" width="12.5%">
+        <img src="https://techstack-generator.vercel.app/rust.svg" alt="Rust" width="65" height="65" />
+        <br>Rust
+      </td>
     <tr>
       <td align="center" width="12.5%">
         <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65" />

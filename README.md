@@ -9,34 +9,30 @@
 ## Tech Stack 
 
 <div align="center">
-  <table>
-    <td align="center" width="12.5%">
+  <table>      
+    <tr>
+       <td align="center" width="12.5%">
         <img src="https://skillicons.dev/icons?i=rust" alt="Rust" width="65" height="65" />
         <br>Rust
       </td>
-    <tr>
-      <td align="center" width="12.5%">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65" />
-        <br>React
-      </td>
        <td align="center" width="12.5%">
-        <img src="https://skillicons.dev/icons?i=typescript" alt="Typescript" width="48" height="48" />
+        <img src="http://img.nyar.net/app/hide.php?key=tUImENqFgc6u_sgoXpoUg9oEbSQMKZZ6l_zfgTZZIZ_rV7xLcDWBBwaNwoOrCUlXoBu4VA" alt="Typescript" width="48" height="48" />
         <br>Typescript
       </td>
       <td align="center" width="12.5%">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65" />
+        <img src="http://img.nyar.net/app/hide.php?key=3oErsGmEwSZ7_e-0AgKfLPf6ZLHifWiHgGKw2ET3EUDIvo0XcGcW78GwckmeOY8dJKBZrg" alt="JavaScript" width="65" height="65" />
         <br>JavaScript
       </td>
       <td align="center" width="12.5%">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=cpp" alt="Cpp" width="65" height="65" />
         <br>C++
       </td>
       <td align="center" width="12.5%">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="65" height="65" />
-        <br>MySQL
+        <img src="http://img.nyar.net/app/hide.php?key=ySIAL2JpkEf5nULjF77PI_XW9ulhvI0c4xmrK36AXEhS1zSJT0Gk8TcGkax2miWQseXtqw" alt="React" width="65" height="65" />
+        <br>React
       </td>
       <td align="center" width="12.5%">
-        <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="C#" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=cs" alt="C#" width="65" height="65" />
         <br>C#
       </td>
     </tr>
@@ -62,13 +58,17 @@
         <br>Electron
       </td>
       <td align="center" width="12.5%">
-        <img src="https://skillicons.dev/icons?i=cloudflare" alt="cloudflare" width="48" height="48" />
-        <br>CloudFlare
+        <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="65" height="65" />
+        <br>MySQL
       </td>
     </tr>
     <tr>      
+        <td align="center" width="12.5%">
+        <img src="https://skillicons.dev/icons?i=cloudflare" alt="cloudflare" width="48" height="48" />
+        <br>CloudFlare
+      </td>
       <td align="center" width="12.5%">
-        <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="docker" width="48" height="48" />
+        <img src="http://img.nyar.net/app/hide.php?key=XBI5pJCln2D77yKYURNQyGZ7Q9Mk6LUmdnnUP_68O6h6Jc2lyq-CKL1BvnzC9k5rldXt-g" alt="docker" width="48" height="48" />
         <br>Docker
       </td>
        <td align="center" width="12.5%">
@@ -76,7 +76,7 @@
         <br>Flutter
       </td>
         <td align="center" width="12.5%">
-        <img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="nginx" width="48" height="48" />
+        <img src="http://img.nyar.net/app/hide.php?key=1T9ZvIeUwAaJu9-l98bAbfJ_dG-tPViYzWj2ttcm1mQQMrAhW4vGl-PtGU2PjF2CUhWW5Q" alt="nginx" width="48" height="48" />
         <br>Nginx
       </td>
         <td align="center" width="12.5%">
@@ -84,13 +84,10 @@
         <br>Postgres
       </td>
         <td align="center" width="12.5%">
-        <img src="https://skillicons.dev/icons?i=obsidian" alt="obsidian" width="48" height="48" />
-        <br>Obsidian
+        <img src="http://img.nyar.net/app/hide.php?key=TYjVOUnjBjXzMT6dh3aSIUtSZYrDy5nRitTgjhnx2gInkTcG5L62oy00R7ofS9TmhddzdQ" alt="Tailwincss" width="48" height="48" />
+        <br>Tailwincss
       </td>
-      <td align="center" width="12.5%">
-        <img src="https://techstack-generator.vercel.app/swift-icon.svg" alt="Swift" width="48" height="48"/>
-        <br>Swift
-      </td>
+    </tr>
   </table>
 </div>
 
